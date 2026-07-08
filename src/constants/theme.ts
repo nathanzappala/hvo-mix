@@ -1,0 +1,93 @@
+// Web-only theme constants - no Platform dependency
+
+export const COLORS_LIGHT = {
+  background: '#FAFAFC',
+  backgroundSecondary: '#F1F2F6',
+  card: '#FFFFFF',
+  cardGlass: 'rgba(255, 255, 255, 0.85)',
+  text: '#0F172A',
+  textSecondary: '#475569',
+  textTertiary: '#94A3B8',
+  accent: '#10B981',
+  accentLight: '#DCFCE7',
+  accentDark: '#059669',
+  diesel: '#3B82F6',
+  dieselLight: '#DBEAFE',
+  dieselDark: '#1D4ED8',
+  border: '#E2E8F0',
+  borderLight: '#F1F5F9',
+  borderFocus: '#CBD5E1',
+  shadow: 'rgba(0, 0, 0, 0.06)',
+  shadowDark: 'rgba(0, 0, 0, 0.12)',
+  white: '#FFFFFF',
+  danger: '#EF4444',
+  dangerLight: '#FEF2F2',
+  warning: '#F59E0B',
+  sliderTrack: '#E2E8F0',
+  sliderActive: '#10B981',
+  sliderThumb: '#FFFFFF',
+  notchActive: '#10B981',
+  notchInactive: '#CBD5E1',
+  modalOverlay: 'rgba(15, 23, 42, 0.5)',
+  segmentedActive: '#10B981',
+  segmentedInactive: '#F1F5F9',
+  segmentedText: '#64748B',
+  segmentedTextActive: '#FFFFFF',
+};
+
+export const COLORS_DARK = {
+  background: '#0F172A',
+  backgroundSecondary: '#1E293B',
+  card: '#1E293B',
+  cardGlass: 'rgba(30, 41, 59, 0.85)',
+  text: '#F1F5F9',
+  textSecondary: '#94A3B8',
+  textTertiary: '#64748B',
+  accent: '#34D399',
+  accentLight: '#064E3B',
+  accentDark: '#10B981',
+  diesel: '#60A5FA',
+  dieselLight: '#1E3A8A',
+  dieselDark: '#3B82F6',
+  border: '#334155',
+  borderLight: '#1E293B',
+  borderFocus: '#475569',
+  shadow: 'rgba(0, 0, 0, 0.3)',
+  shadowDark: 'rgba(0, 0, 0, 0.5)',
+  white: '#1E293B',
+  danger: '#F87171',
+  dangerLight: '#451A1F',
+  warning: '#FBBF24',
+  sliderTrack: '#475569',
+  sliderActive: '#34D399',
+  sliderThumb: '#F1F5F9',
+  notchActive: '#34D399',
+  notchInactive: '#475569',
+  modalOverlay: 'rgba(0, 0, 0, 0.8)',
+  segmentedActive: '#34D399',
+  segmentedInactive: '#0F172A',
+  segmentedText: '#94A3B8',
+  segmentedTextActive: '#0F172A',
+};
+
+export const COLORS = COLORS_LIGHT;
+
+export const SPACING = {
+  xs: 4,
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  xxl: 24,
+  xxxl: 32,
+};
+
+export const BORDER_RADIUS = {
+  sm: 8,
+  md: 12,
+  lg: 16,
+  xl: 20,
+  full: 999,
+};
+
+export type ColorScheme = 'light' | 'dark';

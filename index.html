@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="HVO Mix" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#10B981" />
+  <meta name="description" content="Calcola la quantità di HVO e Diesel per il tuo pieno" />
+
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./new-icons/icon.png" />
+
+  <!-- iOS splash screen / icons -->
+  <link rel="apple-touch-icon" sizes="1024x1024" href="./new-icons/iOS-Default-1024x1024@1x.png" />
+
+  <title>HVO Mix</title>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./service-worker.js').then(reg => {
+          console.log('SW registered:', reg.scope);
+        }).catch(err => {
+          console.warn('SW registration failed:', err);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

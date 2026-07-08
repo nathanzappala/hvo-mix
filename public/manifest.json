@@ -1,0 +1,36 @@
+{
+  "name": "HVO Mix",
+  "short_name": "HVO Mix",
+  "description": "Calcola la quantità di HVO e Diesel per il tuo pieno",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAFAFC",
+  "theme_color": "#10B981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./new-icons/iOS-Default-1024x1024@1x.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./new-icons/iOS-Dark-1024x1024@1x.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./new-icons/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
